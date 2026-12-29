@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Open World Prototype</title>
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <div id="hud" class="hidden">
+      <div class="hud-panel hud-mission">
+        <div id="mission"></div>
+        <div id="progress"></div>
+      </div>
+      <div id="speed" class="hud-panel hidden"></div>
+      <div id="notification" class="hidden"></div>
+      <div id="controls" class="hud-panel"></div>
+    </div>
+
+    <div id="menu" class="overlay">
+      <div class="panel">
+        <h1>Open World Prototype</h1>
+        <p>Компактный открытый мир на примитивах: перемещение, машина, три миссии и сохранения.</p>
+        <button id="continue-button" class="hidden">Продолжить</button>
+        <button id="new-game-button">Новая игра</button>
+        <p class="hint">Desktop, клавиатура и мышь. Внешние ассеты не нужны.</p>
+      </div>
+    </div>
+
+    <div id="pause" class="overlay hidden">
+      <div class="panel">
+        <h2>Пауза</h2>
+        <button id="resume-button">Продолжить</button>
+        <button id="save-button">Сохраниться</button>
+        <button id="restart-button" class="danger">Начать заново</button>
+        <p id="save-status" class="hint"></p>
+        <p class="hint">WASD — движение, Shift — бег, мышь — камера, E — машина, Esc — пауза.</p>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
